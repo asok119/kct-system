@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "482743645839",
+    "project_id": "kct-works",
+    "storage_bucket": "kct-works.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482743645839:android:ca995c268ca5ce0c7c22fa",
+        "android_client_info": {
+          "package_name": "com.example.kct_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsmhSGF8oCQ6xdsu5gAG1pgImFICSjGh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
